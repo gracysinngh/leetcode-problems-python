@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/gracysinngh/DSA-Python-/tree/master/0014-longest-common-prefix) |
 | [0189-rotate-array](https://github.com/gracysinngh/DSA-Python-/tree/master/0189-rotate-array) |
 ## Math
 |  |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/gracysinngh/DSA-Python-/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/gracysinngh/DSA-Python-/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/gracysinngh/DSA-Python-/tree/master/0344-reverse-string) |
 ## Hash Table
@@ -27,4 +29,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/gracysinngh/DSA-Python-/tree/master/0242-valid-anagram) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/gracysinngh/DSA-Python-/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
