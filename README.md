@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/gracysinngh/DSA-Python-/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/gracysinngh/DSA-Python-/tree/master/0035-search-insert-position) |
 | [0189-rotate-array](https://github.com/gracysinngh/DSA-Python-/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/gracysinngh/DSA-Python-/tree/master/0217-contains-duplicate) |
 | [0704-binary-search](https://github.com/gracysinngh/DSA-Python-/tree/master/0704-binary-search) |
 ## Math
 |  |
@@ -28,11 +29,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/gracysinngh/DSA-Python-/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/gracysinngh/DSA-Python-/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/gracysinngh/DSA-Python-/tree/master/0015-3sum) |
+| [0217-contains-duplicate](https://github.com/gracysinngh/DSA-Python-/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/gracysinngh/DSA-Python-/tree/master/0242-valid-anagram) |
 ## Trie
 |  |
